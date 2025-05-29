@@ -1,9 +1,14 @@
-### Planificación Inicial
+#  Planificación Inicial 
+Todo comenzó en un grupo de WhatsApp, donde compartimos ideas iniciales. Para organizarnos , realizamos una reunión por Discord el día , en la que definimos roles y tareas.
 
-Todo se originó en un grupo de whatsap
-Para iniciar este sprint hicimos una reunión en discord, para organizarnos y poner en común entendimiento las tareas a hacer.
+Durante esa reunión y otras que hicimos durante las siguientes semanas se acordó lo siguiente:
 
+* Crear la organización y el repositorio en GitHub y compartir el acceso con todos los miembros.
 
-En la misma llamad Se creó el tablero Kamban. Pensamos el co
-Cómo se distribuyeron las primeras tareas (creación del repositorio, invitación de miembros, creación del Kanban, inicio del README, creación de ramas personales, etc.).
+* Crear el tablero Kanban en GitHub Projects para organizar las tareas.
 
+* Definir la idea del proyecto e iniciar la redacción del README.md.
+
+* Cada integrante creó su rama personal desde la rama develop para comenzar a trabajar de forma independiente.
+
+* Se asignaron tareas iniciales.
